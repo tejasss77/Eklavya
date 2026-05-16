@@ -1,4 +1,5 @@
-# SkillBridge Connect
+# Eklavya
+
 
 Skill-sharing platform with a clean split architecture:
 
